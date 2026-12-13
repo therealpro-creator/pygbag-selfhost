@@ -2,7 +2,7 @@
 
 Run it on a finished pygbag build (after `python -m pygbag --build <game>`):
 
-    python pygbag_selfhost.py <game>/build/web
+    python -m pygbag_selfhost <game>/build/web
 
 What it does:
 1. Downloads the runtime files that a pygbag page normally loads from pygame-web.github.io

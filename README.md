@@ -17,8 +17,9 @@ fails or stalls. Nothing is loaded from github.io any more.
 ## Use
 
 ```sh
-python -m pygbag --build mygame             # as usual
-python pygbag_selfhost.py mygame/build/web  # then once on the result
+pip install git+https://github.com/therealpro-creator/pygbag-selfhost
+python -m pygbag --build mygame              # as usual
+python -m pygbag_selfhost mygame/build/web   # then once on the result
 ```
 
 Upload `mygame/build/web` to your host (Netlify, Cloudflare Pages, GitHub Pages, itch.io...).
@@ -59,7 +60,7 @@ pygbag ile web'e çıkardığın pygame oyunu, okul ağında github.io engelli o
 ya da yavaş internette "Loading..." ekranında kalıyorsa bu araç iki sorunu da çözer: Python
 ortamını kendi sitene koyar, büyük dosyaları küçük parçalara böler ve kopan parçayı yeniden
 indirir. Kullanım: önce `python -m pygbag --build oyunum`, sonra
-`python pygbag_selfhost.py oyunum/build/web --lang tr`.
+`python -m pygbag_selfhost oyunum/build/web --lang tr`.
 
 ## License
 
